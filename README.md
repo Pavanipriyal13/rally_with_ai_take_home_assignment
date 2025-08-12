@@ -46,5 +46,3 @@ Physics problem sets.
 Educational presentations.
 
 Engineering design illustrations.
-
-Internship or assignment submissions.
